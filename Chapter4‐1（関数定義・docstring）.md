@@ -79,11 +79,11 @@ def menu4(food, *args, **kwargs):　#def menu4(food, **kwargs, *args,):ではエ
 menu4("banana", "apple", "orange", entree="beef", drink="coffee")
 ```
 
-### docstring
+### [docstring](#docstring)
 ```python
 # docstring
 # Pythonの関数の説明を記述するための文章
-# 関数の説明や、引数及び返り血の説明や型について記述する
+# 関数の説明や、引数及び返り値の説明や型について記述する
 def example_func(param1, param2):
     """Docstring example for describing overall explanation of function
     
